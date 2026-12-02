@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Local model outputs
+models/*.onnx
+models/*.png
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# One-off fixture export for ecg-qrs (copy manually into ecg-qrs/tests/fixtures/)
+scripts/_fixture_out/
+
+# Editor / OS
+.DS_Store
+.vscode/

@@ -1,0 +1,14 @@
+{
+  "classes": [
+    "N",
+    "S",
+    "V",
+    "F",
+    "Q"
+  ],
+  "window_size": 360,
+  "window_before": 108,
+  "window_after": 252,
+  "sample_rate": 360,
+  "best_macro_f1": 0.3252156608021638
+}
