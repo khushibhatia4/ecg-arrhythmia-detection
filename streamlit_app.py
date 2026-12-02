@@ -93,7 +93,7 @@ def main() -> None:
                 for beat in beats
             ],
             hide_index=True,
-            use_container_width=True,
+            width="stretch",
         )
     else:
         st.info("No beats were detected in this signal.")
