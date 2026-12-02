@@ -50,6 +50,7 @@ src/ecg/          core library
   evaluate.py       per-class report + confusion matrix
   inference.py      R-peak detection + classify an arbitrary signal
 api/main.py       FastAPI inference server
+streamlit_app.py Streamlit single-lead ECG viewer
 frontend/         React + Vite app (upload + annotated ECG viewer)
 scripts/          prepare_data.py, smoke_test.py
 ```
@@ -117,6 +118,19 @@ are supported; for a multi-column CSV, include one ECG/signal column (for exampl
 ECG images, select a single lead and enter its displayed duration to extract an
 approximate waveform in the browser. Review the extracted result carefully; image
 digitization and classification are experimental, not diagnostic.
+
+### 6. Run or deploy the Streamlit app
+
+Run locally from the repository root:
+
+```bash
+uv run streamlit run streamlit_app.py
+```
+
+To deploy on [Streamlit Community Cloud](https://share.streamlit.io), create an
+app from this GitHub repository, select branch `main` and entrypoint
+`streamlit_app.py`, and use Python 3.12. The Cloud app uses the repository's
+`uv.lock` for dependencies.
 
 ## API
 
