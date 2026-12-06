@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://ecg-arrhythmia-api.onrender.com/:path*"
+      "destination": "https://ecg-arrhythmia-api-e7ey.onrender.com/:path*"
     },
     {
       "source": "/(.*)",
